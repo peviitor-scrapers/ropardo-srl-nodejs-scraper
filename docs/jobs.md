@@ -10,11 +10,11 @@
 | Location | Municipiul Sibiu, Sibiu |
 | Website | [https://www.ropardo.ro](https://www.ropardo.ro) |
 | Careers | [https://jobs.ropardo.ro](https://jobs.ropardo.ro), [https://ropardo.ro/careers/for-students/](https://ropardo.ro/careers/for-students/) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-02 |
 
 ## Current Job Listings (8)
 
-_Generated: 2026-11-30T17:39:16.842Z_
+_Generated: 2026-12-02T00:37:35.261Z_
 
 ### Junior BI Developer: Transforming Data into Business Insights - open for students
 
