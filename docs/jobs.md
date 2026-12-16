@@ -14,7 +14,7 @@
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-16T01:41:55.548Z_
+_Generated: 2026-12-16T16:26:18.311Z_
 
 ### Junior BI Developer: Transforming Data into Business Insights - open for students
 
